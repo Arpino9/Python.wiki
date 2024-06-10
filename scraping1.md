@@ -1,7 +1,7 @@
 # scraping1.exe：試験.comのスクレイピング①
 
-## 該当ソース
-<a href="https://github.com/Arpino9/Python/blob/main/scraping1.pyw">scraping1.pyw</a>
+## 該当exe
+<a href="https://github.com/Arpino9/Python/blob/main/scraping1.exe">scraping1.exe</a>
 
 ## 概要
 <p>試験.comの問題情報をスクレイピングしてExcel出力します。対象範囲はITパスポート～応用情報まで。<br>
