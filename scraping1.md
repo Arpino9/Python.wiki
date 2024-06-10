@@ -3,6 +3,9 @@
 ## 該当exe
 <a href="https://github.com/Arpino9/Python/blob/main/scraping1.exe">scraping1.exe</a>
 
+## 該当ソース
+<a href="https://github.com/Arpino9/Python/blob/main/scraping1.pyw">scraping1.pyw</a>
+
 ## 概要
 <p>試験.comの問題情報をスクレイピングしてExcel出力します。対象範囲はITパスポート～応用情報まで。<br>
 <a href="https://github.com/Arpino9/GoogleAppsScript/wiki/GetTasks_old">GetTasks</a>の改良型です。</p>
